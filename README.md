@@ -9,6 +9,7 @@ Security incident investigations by **Haris Ali**. Each lab starts from an alert
 | [Lab 3: Emotet and TrickBot infection](lab-03-emotet-trickbot/) | A workstation sent data to a bare IP address for three hours | Two pieces of malware on one computer, stolen browser passwords and programs disguised as pictures | `tshark`, MITRE ATT&CK |
 | [Lab 4: IcedID with a hands-on attacker](lab-04-icedid-hands-on-attacker/) | A long connection on port 443 was not normal encrypted traffic | Malware on one computer, an attacker listing the network through it, and a second computer to check | `tshark`, MITRE ATT&CK |
 | [Lab 5: Qakbot to the domain controller](lab-05-qakbot-domain-controller/) | A workstation contacted dozens of mail servers, then random services appeared on the domain controller | The same malware file copied to the server three times, proved by its fingerprint | `tshark`, SHA-256, MITRE ATT&CK |
+| [Lab 6: Log4Shell on Linux and Windows](lab-06-log4shell/) | Two web servers called an unknown address straight after receiving a web request | One flaw attacked in two ways, and a detection rule that covers both | `tshark`, Sysmon, SQL, Sigma, Splunk, Microsoft Defender, MITRE ATT&CK |
 
 These are guided training labs that use public evidence, not incidents at an employer. No malware or packet captures are stored here. Each write-up links to its source.
 
