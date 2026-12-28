@@ -7,6 +7,7 @@ Security incident investigations by **Haris Ali**. Each lab starts from an alert
 | [Lab 1: RedLine infostealer](lab-01-redline-infostealer/) | One computer sent half a megabyte to an unknown address | A stolen browser login and Word document, traced to the malware's server | `tshark`, MITRE ATT&CK |
 | [Lab 2: Microsoft 365 email compromise](lab-02-microsoft-365-email-compromise/) | Invoice replies went missing, even after a password change | Hidden mail rules and a lookalike administrator account, traced to one address | SQL, Microsoft 365 audit log, MITRE ATT&CK |
 | [Lab 3: Emotet and TrickBot infection](lab-03-emotet-trickbot/) | A workstation sent data to a bare IP address for three hours | Two pieces of malware on one computer, stolen browser passwords and programs disguised as pictures | `tshark`, MITRE ATT&CK |
+| [Lab 4: IcedID with a hands-on attacker](lab-04-icedid-hands-on-attacker/) | A long connection on port 443 was not normal encrypted traffic | Malware on one computer, an attacker listing the network through it, and a second computer to check | `tshark`, MITRE ATT&CK |
 
 These are guided training labs that use public evidence, not incidents at an employer. No malware or packet captures are stored here. Each write-up links to its source.
 
