@@ -1,0 +1,13 @@
+# SOC Labs Portfolio
+
+Security incident investigations by **Haris Ali**. Each lab starts from an alert, works through the evidence step by step, and ends with a response plan. Each write-up also says what the evidence could not prove.
+
+| Lab | Alert | What I found | Tools |
+| --- | --- | --- | --- |
+| [Lab 1: RedLine infostealer](lab-01-redline-infostealer/) | One computer sent half a megabyte to an unknown address | A stolen browser login and Word document, traced to the malware's server | `tshark`, MITRE ATT&CK |
+
+These are guided training labs that use public evidence, not incidents at an employer. No malware or packet captures are stored here. Each write-up links to its source.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/harisali-infosec) · [More labs on GitHub](https://github.com/Haris-Ali-CybersecurityAnalyst/cybersecurity-labs-portfolio)
