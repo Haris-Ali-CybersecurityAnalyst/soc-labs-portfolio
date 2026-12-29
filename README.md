@@ -12,6 +12,7 @@ Security incident investigations by **Haris Ali**. Each lab starts from an alert
 | [Lab 6: Log4Shell on Linux and Windows](lab-06-log4shell/) | Two web servers called an unknown address straight after receiving a web request | One flaw attacked in two ways, and a detection rule that covers both | `tshark`, Sysmon, SQL, Sigma, Splunk, Microsoft Defender, MITRE ATT&CK |
 | [Lab 7: AWS account attack](lab-07-aws-account-attack/) | One address made 2,154 requests to a cloud account in 35 minutes | Which actions failed and which worked: 20 secrets read, data shared outside and back doors created, then removed | SQL, AWS CloudTrail, MITRE ATT&CK |
 | [Lab 8: APT29-style attack across two computers](lab-08-apt29-style-attack/) | A user opened a program disguised as a document | A Windows security prompt bypassed, two back doors, a second computer reached in 19 minutes and an attempt to erase the evidence | SQL, Sysmon, Windows event logs, MITRE ATT&CK |
+| [Lab 9: Golden ticket attack on a Windows domain](lab-09-golden-ticket/) | An account with no recorded sign-in was given access to two computers | A forged Kerberos pass, proved with two sources of evidence, 22 minutes after one click | SQL, Sysmon, Windows Security and PowerShell logs, MITRE ATT&CK |
 
 These are guided training labs that use public evidence, not incidents at an employer. No malware or packet captures are stored here. Each write-up links to its source.
 
