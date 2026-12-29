@@ -1,6 +1,6 @@
 # SOC Labs Portfolio
 
-Security incident investigations by **Haris Ali**. Each lab starts from an alert or a scan, works through the evidence step by step, and ends with a response plan. Each write-up also says what the evidence could not prove.
+Security incident investigations by **Haris Ali**. Each lab starts from an alert, a scan or an AI agent's decision, works through the evidence step by step, and ends with a response plan. Each write-up also says what the evidence could not prove.
 
 | Lab | Starting point | What I found | Tools |
 | --- | --- | --- | --- |
@@ -15,6 +15,7 @@ Security incident investigations by **Haris Ali**. Each lab starts from an alert
 | [Lab 9: Golden ticket attack on a Windows domain](lab-09-golden-ticket/) | An account with no recorded sign-in was given access to two computers | A forged Kerberos pass, proved with two sources of evidence, 22 minutes after one click | SQL, Sysmon, Windows Security and PowerShell logs, MITRE ATT&CK |
 | [Lab 10: Suspected Golden SAML attack](lab-10-golden-saml/) | A program read a user's email minutes after an app gained new access | The sign-in server's settings and key read, then a cloud app given mail access. A forged sign-in is likely, not proven | SQL, AD FS, Active Directory, Microsoft Entra ID and Office 365 logs, MITRE ATT&CK |
 | [Lab 11: What to fix first](lab-11-vulnerability-management/) | A scan of seven servers returned 413 findings | 16 to fix first, a server the scanner could not see inside and one that already showed signs of a break-in | SQL, CISA KEV, EPSS, OSV-Scanner, Suricata, MITRE ATT&CK |
+| [Lab 12: Checking an AI SOC agent](lab-12-checking-an-ai-soc-agent/) | An AI agent closed an alert on the main server as harmless, with 96% confidence | Five of its eight reasons were false and the alert was a real attack. A safer review rule cut missed attacks from 6 to 0 in a 14-case test | SQL, Sysmon, Windows Security and System logs, MITRE ATT&CK |
 
 These are guided training labs that use public evidence, not incidents at an employer. No malware or packet captures are stored here. Each write-up links to its source.
 
