@@ -1,8 +1,8 @@
 # SOC Labs Portfolio
 
-Security incident investigations by **Haris Ali**. Each lab starts from an alert, works through the evidence step by step, and ends with a response plan. Each write-up also says what the evidence could not prove.
+Security incident investigations by **Haris Ali**. Each lab starts from an alert or a scan, works through the evidence step by step, and ends with a response plan. Each write-up also says what the evidence could not prove.
 
-| Lab | Alert | What I found | Tools |
+| Lab | Starting point | What I found | Tools |
 | --- | --- | --- | --- |
 | [Lab 1: RedLine infostealer](lab-01-redline-infostealer/) | One computer sent half a megabyte to an unknown address | A stolen browser login and Word document, traced to the malware's server | `tshark`, MITRE ATT&CK |
 | [Lab 2: Microsoft 365 email compromise](lab-02-microsoft-365-email-compromise/) | Invoice replies went missing, even after a password change | Hidden mail rules and a lookalike administrator account, traced to one address | SQL, Microsoft 365 audit log, MITRE ATT&CK |
@@ -14,6 +14,7 @@ Security incident investigations by **Haris Ali**. Each lab starts from an alert
 | [Lab 8: APT29-style attack across two computers](lab-08-apt29-style-attack/) | A user opened a program disguised as a document | A Windows security prompt bypassed, two back doors, a second computer reached in 19 minutes and an attempt to erase the evidence | SQL, Sysmon, Windows event logs, MITRE ATT&CK |
 | [Lab 9: Golden ticket attack on a Windows domain](lab-09-golden-ticket/) | An account with no recorded sign-in was given access to two computers | A forged Kerberos pass, proved with two sources of evidence, 22 minutes after one click | SQL, Sysmon, Windows Security and PowerShell logs, MITRE ATT&CK |
 | [Lab 10: Suspected Golden SAML attack](lab-10-golden-saml/) | A program read a user's email minutes after an app gained new access | The sign-in server's settings and key read, then a cloud app given mail access. A forged sign-in is likely, not proven | SQL, AD FS, Active Directory, Microsoft Entra ID and Office 365 logs, MITRE ATT&CK |
+| [Lab 11: What to fix first](lab-11-vulnerability-management/) | A scan of seven servers returned 413 findings | 16 to fix first, a server the scanner could not see inside and one that already showed signs of a break-in | SQL, CISA KEV, EPSS, OSV-Scanner, Suricata, MITRE ATT&CK |
 
 These are guided training labs that use public evidence, not incidents at an employer. No malware or packet captures are stored here. Each write-up links to its source.
 
